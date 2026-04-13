@@ -2,18 +2,18 @@
 ### *Diagnosing a Silent Revenue Leak in a Fintech Platform*
 
 ---
-
+![Image](https://github.com/user-attachments/assets/b6e21516-23c8-4a1f-be56-16ce35febc4d)
 ## EXECUTIVE SUMMARY
 
-In November 2025, a digital payment platform experienced a sudden and unexplained drop in transaction volume — a 26% decline that wiped out over ₦970,000 in monthly revenue, seemingly overnight.
+In November 2025, a digital payment platform experienced a sudden and unexplained drop in transaction volume - a 26% decline that wiped out over ₦970,000 in monthly revenue, seemingly overnight.
 
 No pricing changes. No marketing shifts. No obvious red flags.
 
-To find the answer, I analyzed transaction records, customer segmentation data, support ticket logs, and app deployment timelines — and built an interactive Power BI dashboard to surface the patterns hidden in the noise.
+To find the answer, I analyzed transaction records, customer segmentation data, support ticket logs, app deployment timelines - and built an interactive Power BI dashboard to surface the patterns hidden in the noise.
 
 The root cause? **A single app release.**
 
-On October 31st, a new Android version was deployed to 65% of the customer base without staged rollout or real-time monitoring. Within days, failed transactions spiked, support tickets flooded in, and nearly half of Android transactions vanished — all while the business appeared healthy from the outside.
+On October 31st, a new Android version was deployed to 65% of the customer base without staged rollout or real-time monitoring. Within days, failed transactions spiked, support tickets flooded in, and nearly half of Android transactions vanished - all while the business appeared healthy from the outside.
 
 **Key strategic actions to prevent recurrence:**
 - Implement a post-release transaction monitoring system with real-time alerts
@@ -32,7 +32,7 @@ Like most fintech platforms, Payflow's business model is volume-driven:
 
 **More transactions = More revenue.**
 
-In late October 2025, everything looked fine — transaction volumes were stable, user growth was steady, no visible operational issues. Then November arrived, and the numbers told a different story.
+In late October 2025, everything looked fine - transaction volumes were stable, user growth was steady, no visible operational issues. Then November arrived, and the numbers told a different story.
 
 The business needed answers to three critical questions:
 
@@ -54,7 +54,7 @@ The business needed answers to three critical questions:
 | Support Tickets | Ticket ID, Customer ID, Date, Category |
 | App Deployments | Deployment Date, Version, Platform, Rollback Date, Release Notes |
 
-**Tools Used:** Power BI · Power Query · DAX
+**Tools Used:** SQL (BigQuery), Power BI · DAX
 
 **Analytical Approach:**
 - Monthly transaction trend analysis
