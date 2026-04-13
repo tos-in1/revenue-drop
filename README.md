@@ -71,14 +71,11 @@ The business needed answers to three critical questions:
 
 Plotting monthly transaction data made the problem immediately visible.
 
-| Month | Transaction Volume | MoM Change |
-|---|---|---|
-| October 2025 | 79,540 | — |
-| November 2025 | 58,931 | **▼ 26%** |
+![Image](https://github.com/user-attachments/assets/b3af7ea9-9489-4c26-8e9e-e4d3cd25cdc3)
 
 > The decline cost Payflow **over ₦970,000 in lost monthly revenue.**
 
-At this point, the question shifted from *"Is there a problem?"* to *"Where did it come from?"*
+At this point, the question shifted from **"Is there a problem?"** to **"Where did it come from?"**
 
 ---
 
@@ -91,13 +88,15 @@ Breaking down the customer base by device type revealed a critical concentration
 
 When transaction volume was analyzed by device type month-over-month, the pattern was impossible to ignore:
 
+![Image](https://github.com/user-attachments/assets/36f60da7-30b3-41c7-a997-48416b7d6528)
+
 | Device | Oct 2025 Transactions | Nov 2025 Transactions | Change |
 |---|---|---|---|
 | Android | 51,591 | 27,529 | **▼ ~47%** |
 | iOS | Stable | Stable | No change |
 | Web | Stable | Stable | No change |
 
-**iOS and Web transactions held steady.** Android transactions nearly halved.
+**Android transactions nearly halved.**
 
 The overall platform decline was not a broad customer behavior shift — it was an Android-specific crisis, driven by the platform's largest segment.
 
