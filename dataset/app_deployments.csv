@@ -1,0 +1,48 @@
+deployment_id,deployment_date,app_version,platform,deployment_type,features_added,known_issues,rollback_date,affected_users_pct,notes
+DEP000028,20/09/2025 00:00,3.3,Android,Production,"Security patches, Enhanced notifications",,,,Standard bi-weekly release
+DEP000040,17/11/2025 00:00,v3.7,Android,Hotfix,,,,,Fixed version with proper Android 12+ compatibility testing
+DEP000027,06/09/2025 00:00,2.9,Web,Production,"  Mobile web responsiveness, Speed improvements  ",,,,Continuous deployment - web platform
+DEP000044,01/12/2025 00:00,3.6,Web,Production,"Performance optimizations, Browser compatibility updates",,,,Continuous deployment - web platform
+DEP000025,09/06/2025 00:00,3.2,Android,Production,"Performance improvements, Bug fixes",,,,Standard bi-weekly release
+DEP000037,03/11/2025 00:00,3.3,Web,Production,"Performance optimizations, Browser compatibility updates",,,,Continuous deployment - web platform
+DEP000013,14/06/2025 00:00,2.6,android,Production,"Performance improvements, Bug fixes",,,,Standard bi-weekly release
+DEP000020,26/07/2025 00:00,2.6,Web,production,"Mobile web responsiveness, Speed improvements",,,,Continuous deployment - web platform
+DEP000005,19/04/2025 00:00,1.9,Web,Production,"New dashboard widgets, UI improvements",,,,Continuous deployment - web platform
+DEP000026,06/09/2025 00:00,2.3,iOS,production,,,,,Monthly iOS release
+DEP000009,17/05/2025 00:00,2.4,Android,Production,"Dark mode improvements, Accessibility updates",,,,Standard bi-weekly release
+DEP000004,19/04/2025 00:00,2.2,Android,Production,"UI updates, New transaction filters",,,,
+DEP000007,03/05/2025,2.2,iOS,Production,"iOS 17 compatibility, Performance improvements",,,,Monthly iOS release
+DEP000041,17/11/2025 00:00,v3.5,Web,Production,"Enhanced security, Bug fixes",,,,Continuous deployment - web platform
+DEP000034,18/10/2025 00:00,3.2,Web,Production,"Performance optimizations, Browser compatibility updates",,,,Continuous deployment - web platform
+DEP000014,14/06/2025 00:00,2.3,Web,Production,"New dashboard widgets, UI improvements",,,,Continuous deployment - web platform
+DEP000018,12/07/2025 00:00,2.5,Web,production,"New dashboard widgets, UI improvements",,,,Continuous deployment - web platform
+DEP000045,15/12/2025 00:00,3.9,Android ,Production,,,,,Standard bi-weekly release
+DEP000016,28/06/2025 00:00,2.4,Web ,Production,"Performance optimizations, Browser compatibility updates",,,,Continuous deployment - web platform
+DEP000010,17/05/2025 00:00,2.1,Web,Production,,,,,Continuous deployment - web platform
+DEP000017,12/07/2025 00:00,v2.8,Android,Production,"Dark mode improvements, Accessibility updates",,,,Standard bi-weekly release
+DEP000030,04/10/2025 00:00,3.4,Android,PRODUCTION,"UI updates, New transaction filters",,,,
+DEP000033,18/10/2025 00:00,3.5,Android,Production,"Performance improvements, Bug fixes",,,,Standard bi-weekly release
+DEP000046,15/12/2025 00:00,3.7,Web,Production,"Performance optimizations, Browser compatibility updates",,,,Continuous deployment - web platform
+DEP000001,05/04/2025 00:00,2.1,Android,Production,"Performance improvements, Bug fixes",,,,Standard bi-weekly release
+DEP000032,04/10/2025 00:00,3.1,Web,Production,"Enhanced security, Bug fixes",,,,Continuous deployment - web platform
+DEP000031,04/10/2025 00:00,2.4,iOS,Production,"Widget updates, Bug fixes",,,,Monthly iOS release
+DEP000006,03/05/2025 00:00,2.3,Android,Production,"UI updates, New transaction filters",,,,Standard bi-weekly release
+DEP000012,31/05/2025 00:00,2.2,Web,Production,"Performance optimizations, Browser compatibility updates",,,,Continuous deployment - web platform
+DEP000035,31/10/2025 00:00,3.6,Android,Production,"Payment gateway migration to v2, New transaction processing engine, Biometric authentication upgrade",Payment gateway v2 incompatible with Android 12 and below. Transaction processing failure on older Android versions. App instability reported post-launch.,01/12/2025 03:00,,Emergency rollback required due to checkout flow breaking on Android 12+ and below
+DEP000002,04/05/2025 00:00,2.1,iOS,Production,"iOS 17 compatibility, Performance improvements",,,,Monthly iOS release
+DEP000042,01/12/2025 00:00,3.8,Android,Production,"Dark mode improvements, Accessibility updates",,,,Standard bi-weekly release
+DEP000022,09/08/2025 00:00,2.7,Web,Production,"Mobile web responsiveness, Speed improvements",,,,Continuous deployment - web platform
+DEP000003,05/04/2025 00:00,1.8,WEB,PRODUCTION,"Enhanced security, Bug fixes",,,,Continuous deployment - web platform
+DEP000036,03/11/2025 00:00,2.5,iOS,Production,,,,,Monthly iOS release
+DEP000024,23/08/2025,2.8,Web,PRODUCTION,"Enhanced security, Bug fixes",,,,Continuous deployment - web platform
+DEP000038,10/11/2025 00:00,3.5,Android,Rollback,,,,,Emergency rollback to v2.13 due to critical checkout bug
+DEP000011,31/05/2025 00:00,2.5,Android,Production,"Performance improvements, Bug fixes",,,,Standard bi-weekly release
+DEP000023,23/08/2025 00:00,3.1,Android,Production,"Dark mode improvements, Accessibility updates",,,,Standard bi-weekly release
+DEP000019,26/07/2025 00:00,2.9,Android,Production,"Dark mode improvements, Accessibility updates",,,,
+DEP000040,17/11/2025 00:00,3.7,Android,Hotfix,"Fixed checkout button for Android 12+, Re-enabled payment flow improvements",,,,Fixed version with proper Android 12+ compatibility testing
+DEP000021,09/08/2025 00:00,3,Android,Production,"UI updates, New transaction filters",,,,
+DEP000008,03/05/2025 00:00,2,Web,Production,"Performance optimizations, Browser compatibility updates",,,,Continuous deployment - web platform
+DEP000043,01/12/2025 00:00,2.6,iOS,Production,"Face ID improvements, UI refinements",,,,Monthly iOS release
+DEP000015,28/06/2025 00:00,2.7,Android,Production,"UI updates, New transaction filters",,,,Standard bi-weekly release
+DEP000029,20/09/2025 00:00,3,Web,Production,"Enhanced security, Bug fixes",,,,Continuous deployment - web platform
+DEP000039,10/11/2025 00:00,3.4,Web,Production,"  Enhanced security, Bug fixes",,,,Continuous deployment - web platform
