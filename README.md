@@ -70,8 +70,7 @@ The business needed answers to three critical questions:
 ### 📉 INSIGHT 1 — When Did the Decline Begin and How Significant Was It?
 
 Plotting monthly transaction data made the problem immediately visible.
-
-![Image](https://github.com/user-attachments/assets/b3af7ea9-9489-4c26-8e9e-e4d3cd25cdc3)
+![Image](https://github.com/user-attachments/assets/af500d0f-0461-4ce9-ba44-5674a93b9a2e)
 
 > The decline cost Payflow **over ₦970,000 in lost monthly revenue.**
 
@@ -82,23 +81,18 @@ At this point, the question shifted from **"Is there a problem?"** to **"Where d
 ### 📱 INSIGHT 2 — Which Customer Segment Drove the Decline?
 
 Breaking down the customer base by device type revealed a critical concentration of risk:
+<img width="572" height="466" alt="Image" src="https://github.com/user-attachments/assets/81f8cf41-5507-4be9-bc30-6014e94ee8d7" />
 
 - **Android users → 65% of total customers**
 - iOS + Web users → 35% of total customers
 
 When transaction volume was analyzed by device type month-over-month, the pattern was impossible to ignore:
 
-![Image](https://github.com/user-attachments/assets/36f60da7-30b3-41c7-a997-48416b7d6528)
+![Image](https://github.com/user-attachments/assets/32aca545-c013-4878-bcb8-24687067b2ca)
 
-| Device | Oct 2025 Transactions | Nov 2025 Transactions | Change |
-|---|---|---|---|
-| Android | 51,591 | 27,529 | **▼ ~47%** |
-| iOS | Stable | Stable | No change |
-| Web | Stable | Stable | No change |
+**Android transactions** in November nearly **halved** that of October 2025.
 
-**Android transactions nearly halved.**
-
-The overall platform decline was not a broad customer behavior shift — it was an Android-specific crisis, driven by the platform's largest segment.
+The overall platform decline was not a broad customer behavior shift - it was an Android-specific crisis, driven by the platform's largest segment.
 
 ---
 
@@ -110,11 +104,16 @@ Three data signals aligned to tell the same story:
 On **October 31st**, Android version 3.6 was deployed — introducing a new payment gateway built for Android 12+ devices. This release went to 100% of Android users simultaneously.
 
 **Signal 2 — Failed Transaction Spike**
+![Image](https://github.com/user-attachments/assets/36c86e5b-fdec-4916-b170-94175a05d6be)
+
 Despite having ~47% fewer total transactions in November, failed transactions hit their **monthly peak**: **5,098 failed transactions** — more than any previous month.
 
 Users weren't transacting less because they wanted to. They were transacting less because transactions were *failing.*
 
 **Signal 3 — Support Ticket Surge**
+
+![Image](https://github.com/user-attachments/assets/51212bf8-b596-4c52-bc93-4134082d82c7)
+
 Android support tickets spiked sharply in November:
 
 | Month | Android Support Tickets |
@@ -123,6 +122,7 @@ Android support tickets spiked sharply in November:
 | November 2025 | **3,340** |
 
 **50% of Android-related complaints** fell under two categories: *failed transactions* and *app functionality issues.*
+![Image](https://github.com/user-attachments/assets/2036d32a-c98a-4f5b-a0e0-c85129494592)
 
 **The Verdict:**
 
@@ -160,7 +160,7 @@ What looked like a mysterious revenue decline turned out to be a traceable, prev
 
 By combining transaction data, customer segmentation, support ticket analysis, and app deployment history, it became possible to pinpoint not just *that* something went wrong — but *exactly when*, *for whom*, and *why*.
 
-The most dangerous business problems are the ones that don't announce themselves. This project is a demonstration that with the right data infrastructure and analytical approach, even silent failures leave a trail — and that trail can be followed all the way back to the source.
+The most dangerous business problems are the ones that don't announce themselves. This project is a demonstration that with the right data infrastructure and analytical approach, even silent failures leave a trail - and that trail can be followed all the way back to the source.
 
 ---
 
@@ -176,6 +176,6 @@ The most dangerous business problems are the ones that don't announce themselves
 
 ---
 
-*Tools: Power BI · Power Query · DAX*
+*Tools: SQL (BigQuery) · Power BI · DAX*
 *Domain: Fintech · Transaction Analytics · Root Cause Analysis*
 *Period Analyzed: January 2025 – December 2025*
