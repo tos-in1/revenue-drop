@@ -2,7 +2,7 @@
 ### *Diagnosing a Silent Revenue Leak in a Fintech Platform*
 
 ---
-![Image](https://github.com/user-attachments/assets/b6e21516-23c8-4a1f-be56-16ce35febc4d)
+![Image](https://github.com/user-attachments/assets/dfbf6f86-4d96-439f-8560-029ba1c60b2b)
 ## EXECUTIVE SUMMARY
 
 In November 2025, a digital payment platform experienced a sudden and unexplained drop in transaction volume - a 26% decline that wiped out over ₦970,000 in monthly revenue, seemingly overnight.
