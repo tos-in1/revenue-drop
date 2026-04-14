@@ -168,14 +168,15 @@ The most dangerous business problems are the ones that don't announce themselves
 
 | File | Description |
 |---|---|
-| `transaction_analysis.pbix` | Power BI dashboard file |
-| `data/transactions.csv` | Transaction records (Jan–Dec 2025) |
-| `data/customers.csv` | Customer segmentation data |
-| `data/support_tickets.csv` | Support ticket records |
-| `data/app_deployments.csv` | App deployment & rollback timeline |
+| `dataset/transactions.csv` | Transaction records (Jan–Dec 2025) |
+| `dataset/customers.csv` | Customer segmentation data |
+| `dataset/support_tickets.csv` | Support ticket records |
+| `dataset/app_deployments.csv` | App deployment & rollback timeline |
 
 ---
 
 *Tools: SQL (BigQuery) · Power BI · DAX*
+
 *Domain: Fintech · Transaction Analytics · Root Cause Analysis*
+
 *Period Analyzed: January 2025 – December 2025*
